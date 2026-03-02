@@ -1,0 +1,183 @@
+pwd
+
+ls
+ls -l
+ls -a
+ls -h
+ls -R
+
+cd foldername
+cd ..
+cd ~
+
+mkdir folder
+mkdir -p a/b/c
+rmdir folder
+
+rm file.txt
+rm -r folder
+rm -rf folder
+
+cp file1 file2
+cp -r folder1 folder2
+
+mv old.txt new.txt
+mv file.txt /path/
+
+touch file.txt
+
+cat file.txt
+nano file.txt
+
+head -n 5 file.txt
+tail -n 5 file.txt
+
+file filename
+wc file.txt
+wc -l file.txt
+wc -w file.txt
+wc -c file.txt
+
+du -h
+df -h
+
+uname
+uname -a
+uname -r
+uname -m
+who
+date
+cal
+cal -y
+bc
+
+ps
+ps -f
+ps -aux
+ps -ax
+
+sleep 100 &
+jobs
+fg %1
+bg %1
+
+kill PID
+kill -9 PID
+kill -15 PID
+kill -l
+
+command > file.txt
+command >> file.txt
+command < file.txt
+command 2> error.txt
+command 2>&1
+command | another_command
+
+cut -c 1-10 file.txt
+cut -d "|" -f 2 file.txt
+cut -d "|" -f 2,3 file.txt
+
+paste file1 file2
+paste -d "|" file1 file2
+
+sort file.txt
+sort -n file.txt
+sort -u file.txt
+sort -t "|" -k 2 file.txt
+
+uniq file.txt
+uniq -c file.txt
+uniq -d file.txt
+uniq -u file.txt
+
+command | tee file.txt
+
+grep "pattern" file.txt
+grep -i "pattern" file.txt
+grep -v "pattern" file.txt
+grep -c "pattern" file.txt
+grep -n "pattern" file.txt
+grep -l "pattern" *.txt
+grep -r "pattern" .
+grep "^[0-9]" file.txt
+grep "000$" file.txt
+grep -E "word1|word2" file.txt
+
+sed 's/old/new/' file.txt
+sed 's/old/new/g' file.txt
+sed -i 's/old/new/g' file.txt
+sed '3d' file.txt
+sed '2,5d' file.txt
+sed -n '3p' file.txt
+sed -n '2,6p' file.txt
+sed '/pattern/d' file.txt
+sed 's/^/text/' file.txt
+sed 's/$/text/' file.txt
+sed -e 's/old/new/' -e '3d' file.txt
+
+awk '{print $1}' file.txt
+awk '{print $0}' file.txt
+awk -F"|" '{print $2}' file.txt
+awk -F"|" '{print $2,$3}' file.txt
+awk '$3 > 100' file.txt
+awk '/pattern/' file.txt
+awk '/pattern/ {print $1}' file.txt
+awk '{sum+=$2} END {print sum}' file.txt
+
+sudo adduser username
+sudo groupadd groupname
+sudo usermod -a -G groupname username
+getent group groupname
+sudo -i -u username
+
+chmod 777 file.txt
+chmod +x script.sh
+chown user file.txt
+chgrp group file.txt
+
+git config --global user.name "Your Name"
+git config --global user.email "email@example.com"
+
+git init
+git init -b main
+git clone URL
+
+git status
+git add file.txt
+git add .
+git commit -m "message"
+
+git log
+git log --oneline
+git branch
+git branch branchname
+git switch branchname
+git checkout branchname
+git merge branchname
+
+git remote add origin URL
+git push -u origin main
+git push
+git pull
+
+ssh username@ip_address
+ssh username@ip_address "command"
+ssh-keygen -t ed25519
+ssh-copy-id username@ip_address
+
+crontab -e
+crontab -l
+crontab -r
+
+at now + 1 minute
+at 12:45
+atq
+atrm job_number
+
+* * * * * command
+
+ls chap*
+ls chap?
+ls chap[xy]
+ls chap[!xy]
+ls chap0[1-3]
